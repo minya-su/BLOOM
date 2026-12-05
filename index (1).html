@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLOOM — An Interactive Digital Garden</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="preview">
+    <div class="camera">
+      <video id="video" playsinline muted></video>
+      <canvas id="overlay"></canvas>
+    </div>
+    <p id="status">Запуск…</p>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js"></script>
+  <script src="sketch.js"></script>
+  <script type="module" src="hand.js"></script>
+</body>
+</html>
